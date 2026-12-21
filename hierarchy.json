@@ -15,6 +15,10 @@
     },
     "MStat Entrance Preparation": {
         "CMI MSc DS (Level 1)": {
+            "__files__": [
+                "CMI MSc DS Syllabus [1797836374]",
+                "Mathematics At A Glance for Class XI & XII, Engineering Entrance and other Competitive Exams-Pearson Education (2014) - Sanjay Mishra [1797836909]"
+            ],
             "1. Pre-Calculus & Algebra": {
                 "__files__": [
                     "1. Sequence and Series - Notes [1786324028]",
@@ -35,18 +39,26 @@
         "IIT JAM MS + ISI MStat (Level 2)": {
             "__files__": [
                 "IIT & ISI - Targets [1787242469]",
-                "JAM2026 Brochure [1783911687]",
-                "ISI Prospectus 2026-27 [1783911751]",
+                "IIT JAM MS - Syllabus [1783911670]",
                 "ISI MStat - Syllabus [1783911733]",
-                "IIT JAM MS - Syllabus [1783911670]"
+                "ISI Prospectus 2026-27 [1783911751]",
+                "JAM2026 Brochure [1783911687]"
             ]
         }
     },
-    "Practice": {
+    "Things In My Mind": {
         "__files__": [
+            "About Divya [1796800903]",
+            "Idea Quarantine [1796787520]",
+            "Things I Tried [1796264992]"
+        ]
+    },
+    "Miscellaneous": {
+        "__files__": [
+            "Notebook Template [1786118405]",
+            "Pocket Notes - Mockup [1793158875]",
             "Sample Daily Planner [1786118509]",
-            "Sample Notebook [1786118453]",
-            "Notebook Template [1786118405]"
+            "Sample Notebook [1786118453]"
         ]
     }
 }
